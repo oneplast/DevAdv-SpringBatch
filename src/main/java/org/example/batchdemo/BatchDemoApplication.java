@@ -11,6 +11,10 @@ import org.springframework.context.annotation.FilterType;
                 @ComponentScan.Filter(
                         type = FilterType.REGEX,
                         pattern = "org\\.example\\.batchdemo\\.C01\\..*"
+                ),
+                @ComponentScan.Filter(
+                        type = FilterType.REGEX,
+                        pattern = "org\\.example\\.batchdemo\\.C02\\..*"
                 )
         }
 )
